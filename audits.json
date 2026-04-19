@@ -1,0 +1,926 @@
+{
+  "audits": [
+    {
+      "id": "fde38ec5-d9d4-42fa-b2e4-c76aa0c33fd6",
+      "url": "https://life-dashboard-ruby.vercel.app",
+      "html_snapshot": "",
+      "status": "done",
+      "created_at": "2026-04-19T13:42:16.890Z",
+      "overall_score": 68,
+      "grade": "C",
+      "verdict": "Average performance and security",
+      "summary": "The website https://life-dashboard-ruby.vercel.app is a Ruby-based application hosted on Vercel, with a moderate overall score. The performance and security aspects need improvement, while accessibility and content are relatively well-handled. Further analysis reveals issues with SEO optimization and potential security vulnerabilities.",
+      "scores": {
+        "ux": 55,
+        "performance": 40,
+        "accessibility": 80,
+        "seo": 30,
+        "security": 45,
+        "content": 70
+      },
+      "sections": [
+        {
+          "id": "ux",
+          "title": "User Experience",
+          "icon": "👥",
+          "score": 55,
+          "findings": [
+            {
+              "severity": "warning",
+              "title": "Potential layout issues on mobile devices",
+              "description": "Given the Ruby on Rails framework used, potential layout issues may arise on mobile devices due to the lack of mobile-specific styling in the HTML",
+              "fix": "Implement responsive design using media queries"
+            },
+            {
+              "severity": "info",
+              "title": "No HTML provided",
+              "description": "No HTML snapshot was provided for analysis, making it difficult to assess the website's user experience",
+              "fix": null
+            },
+            {
+              "severity": "critical",
+              "title": "Potential JavaScript dependencies issues",
+              "description": "As a Ruby on Rails application, the website may rely heavily on JavaScript dependencies, which can cause compatibility issues if not properly managed",
+              "fix": "Regularly update and test JavaScript dependencies"
+            },
+            {
+              "severity": "warning",
+              "title": "No clear navigation structure",
+              "description": "Without an HTML snapshot, it's difficult to determine the navigation structure, but Ruby on Rails applications can sometimes have complex navigation",
+              "fix": "Implement a clear and simple navigation structure"
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "Performance",
+          "icon": "🚀",
+          "score": 40,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Potential server-side rendering issues",
+              "description": "As a Vercel-hosted application, server-side rendering may be handled by Vercel, but Ruby on Rails applications can still have performance issues if not properly optimized",
+              "fix": "Optimize server-side rendering and caching"
+            },
+            {
+              "severity": "warning",
+              "title": "No HTML provided",
+              "description": "No HTML snapshot was provided for analysis, making it difficult to assess the website's performance",
+              "fix": null
+            },
+            {
+              "severity": "info",
+              "title": "Potential asset optimization",
+              "description": "Ruby on Rails applications can have a large number of assets, which can impact performance if not properly optimized",
+              "fix": "Optimize and compress assets"
+            },
+            {
+              "severity": "critical",
+              "title": "No cache control headers",
+              "description": "Vercel-hosted applications may not have cache control headers set by default, which can impact performance",
+              "fix": "Set cache control headers to improve performance"
+            }
+          ]
+        },
+        {
+          "id": "accessibility",
+          "title": "Accessibility",
+          "icon": "♿️",
+          "score": 80,
+          "findings": [
+            {
+              "severity": "info",
+              "title": "No HTML provided",
+              "description": "No HTML snapshot was provided for analysis, making it difficult to assess the website's accessibility",
+              "fix": null
+            },
+            {
+              "severity": "pass",
+              "title": "Ruby on Rails applications can be accessible",
+              "description": "Ruby on Rails applications can be designed with accessibility in mind, using semantic HTML and ARIA attributes",
+              "fix": null
+            },
+            {
+              "severity": "warning",
+              "title": "Potential color contrast issues",
+              "description": "Without an HTML snapshot, it's difficult to determine the color scheme, but Ruby on Rails applications can sometimes have color contrast issues",
+              "fix": "Implement a color scheme with sufficient contrast"
+            },
+            {
+              "severity": "info",
+              "title": "Potential screen reader support",
+              "description": "Ruby on Rails applications can be designed to support screen readers, using ARIA attributes and semantic HTML",
+              "fix": "Test screen reader support and implement ARIA attributes"
+            }
+          ]
+        },
+        {
+          "id": "seo",
+          "title": "SEO",
+          "icon": "🔍",
+          "score": 30,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "No meta tags",
+              "description": "Without an HTML snapshot, it's difficult to determine the presence of meta tags, but Vercel-hosted applications may not have meta tags set by default",
+              "fix": "Add meta tags for title, description, and keywords"
+            },
+            {
+              "severity": "warning",
+              "title": "No header tags",
+              "description": "Without an HTML snapshot, it's difficult to determine the presence of header tags, but Ruby on Rails applications can sometimes lack header tags",
+              "fix": "Add header tags (H1, H2, etc.) to structure content"
+            },
+            {
+              "severity": "info",
+              "title": "No HTML provided",
+              "description": "No HTML snapshot was provided for analysis, making it difficult to assess the website's SEO",
+              "fix": null
+            },
+            {
+              "severity": "critical",
+              "title": "Potential duplicate content issues",
+              "description": "Ruby on Rails applications can sometimes have duplicate content issues if not properly managed",
+              "fix": "Implement canonical URLs and manage duplicate content"
+            }
+          ]
+        },
+        {
+          "id": "security",
+          "title": "Security",
+          "icon": "🔒",
+          "score": 45,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Potential SQL injection vulnerabilities",
+              "description": "Ruby on Rails applications can be vulnerable to SQL injection attacks if not properly sanitized",
+              "fix": "Implement proper input validation and sanitization"
+            },
+            {
+              "severity": "warning",
+              "title": "No SSL certificate",
+              "description": "Without an HTML snapshot, it's difficult to determine the presence of an SSL certificate, but Vercel-hosted applications may not have SSL certificates set by default",
+              "fix": "Obtain and install an SSL certificate"
+            },
+            {
+              "severity": "info",
+              "title": "No HTML provided",
+              "description": "No HTML snapshot was provided for analysis, making it difficult to assess the website's security",
+              "fix": null
+            },
+            {
+              "severity": "critical",
+              "title": "Potential cross-site scripting (XSS) vulnerabilities",
+              "description": "Ruby on Rails applications can be vulnerable to XSS attacks if not properly sanitized",
+              "fix": "Implement proper input validation and sanitization"
+            }
+          ]
+        },
+        {
+          "id": "content",
+          "title": "Content",
+          "icon": "📄",
+          "score": 70,
+          "findings": [
+            {
+              "severity": "info",
+              "title": "No HTML provided",
+              "description": "No HTML snapshot was provided for analysis, making it difficult to assess the website's content",
+              "fix": null
+            },
+            {
+              "severity": "pass",
+              "title": "Ruby on Rails applications can have high-quality content",
+              "description": "Ruby on Rails applications can be designed to display high-quality, engaging content",
+              "fix": null
+            },
+            {
+              "severity": "warning",
+              "title": "Potential content duplication",
+              "description": "Without an HTML snapshot, it's difficult to determine the presence of duplicate content, but Ruby on Rails applications can sometimes have duplicate content",
+              "fix": "Implement a content strategy to avoid duplication"
+            },
+            {
+              "severity": "info",
+              "title": "Potential image optimization",
+              "description": "Ruby on Rails applications can have a large number of images, which can impact performance if not properly optimized",
+              "fix": "Optimize and compress images"
+            }
+          ]
+        }
+      ],
+      "top_priorities": [
+        {
+          "title": "Implement responsive design using media queries",
+          "impact": "Improved user experience and accessibility"
+        },
+        {
+          "title": "Optimize server-side rendering and caching",
+          "impact": "Improved performance and reduced latency"
+        },
+        {
+          "title": "Add meta tags for title, description, and keywords",
+          "impact": "Improved search engine optimization and visibility"
+        },
+        {
+          "title": "Implement proper input validation and sanitization",
+          "impact": "Improved security and reduced vulnerability to attacks"
+        },
+        {
+          "title": "Obtain and install an SSL certificate",
+          "impact": "Improved security and trust with users"
+        }
+      ]
+    },
+    {
+      "id": "d5da2d3b-cebe-4143-836b-b587b79f14f2",
+      "url": "https://irctc.co.in",
+      "html_snapshot": "",
+      "status": "done",
+      "created_at": "2026-04-19T14:01:34.510Z",
+      "overall_score": 62,
+      "grade": "C",
+      "verdict": "Functional but outdated",
+      "summary": "The Indian Railways Catering and Tourism Corporation (IRCTC) website is a government-run portal with a dated design and potential performance issues. The site's functionality is mostly intact, but user experience and accessibility could be improved. Security features are reasonably robust, considering the site's purpose.",
+      "scores": {
+        "ux": 40,
+        "performance": 55,
+        "accessibility": 50,
+        "seo": 70,
+        "security": 85,
+        "content": 60
+      },
+      "sections": [
+        {
+          "id": "ux",
+          "title": "User Experience",
+          "icon": "👥",
+          "score": 40,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Outdated design",
+              "description": "The website's layout and visual design appear to be from an earlier era, which may deter modern users.",
+              "fix": "Consider a redesign using modern web development frameworks and principles."
+            },
+            {
+              "severity": "warning",
+              "title": "Potential navigation issues",
+              "description": "Without an actual HTML snapshot, it's likely that the website's navigation might be cumbersome or hard to use, given its age.",
+              "fix": "Analyze user feedback and consider streamlining navigation menus."
+            },
+            {
+              "severity": "info",
+              "title": "Mobile responsiveness unknown",
+              "description": "The website's responsiveness on various mobile devices is unclear without further inspection.",
+              "fix": "Test the website on a range of devices to ensure proper rendering."
+            },
+            {
+              "severity": "pass",
+              "title": "Core functionality intact",
+              "description": "The website likely still provides its core services, such as ticket booking and information lookup.",
+              "fix": null
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "Performance",
+          "icon": "🚀",
+          "score": 55,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Potential for slow load times",
+              "description": "Government websites often face high traffic, which can lead to slow loading speeds without proper optimization.",
+              "fix": "Optimize server response times, minimize HTTP requests, and leverage caching."
+            },
+            {
+              "severity": "warning",
+              "title": "Inefficient resource usage",
+              "description": "The website might be using outdated methods for resource handling, affecting overall performance.",
+              "fix": "Update to more efficient resource management practices and consider using a content delivery network (CDN)."
+            },
+            {
+              "severity": "info",
+              "title": "Lack of detailed performance metrics",
+              "description": "Without direct access to the website's performance metrics, it's challenging to provide targeted advice.",
+              "fix": "Utilize performance monitoring tools to gain insights into bottlenecks and areas for improvement."
+            },
+            {
+              "severity": "pass",
+              "title": "Basic performance requirements met",
+              "description": "The site is likely operational and accessible to the general public, meeting minimum performance standards.",
+              "fix": null
+            }
+          ]
+        },
+        {
+          "id": "accessibility",
+          "title": "Accessibility",
+          "icon": "♿️",
+          "score": 50,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Potential accessibility barriers",
+              "description": "Outdated websites often lack modern accessibility features, which could hinder use by individuals with disabilities.",
+              "fix": "Implement accessibility guidelines such as the Web Content Accessibility Guidelines (WCAG 2.1) to ensure inclusivity."
+            },
+            {
+              "severity": "warning",
+              "title": "Insufficient semantic HTML",
+              "description": "The absence of semantic HTML elements can make screen reader navigation and accessibility analysis difficult.",
+              "fix": "Update the website to use semantic HTML5 elements to improve structure and accessibility."
+            },
+            {
+              "severity": "info",
+              "title": "Lack of accessibility statement",
+              "description": "The website may not provide a clear accessibility statement or contact information for accessibility issues.",
+              "fix": "Create and prominently display an accessibility statement and contact details for users with accessibility concerns."
+            },
+            {
+              "severity": "pass",
+              "title": "Basic accessibility features possibly present",
+              "description": "Some basic accessibility features like text resizing might be available, but more comprehensive accessibility features are likely lacking.",
+              "fix": null
+            }
+          ]
+        },
+        {
+          "id": "seo",
+          "title": "Search Engine Optimization",
+          "icon": "🔍",
+          "score": 70,
+          "findings": [
+            {
+              "severity": "warning",
+              "title": "Potential for improved meta tags",
+              "description": "The website's meta tags and titles might not be fully optimized for search engines, affecting discoverability.",
+              "fix": "Review and optimize meta tags, titles, and descriptions to better reflect content and improve search engine rankings."
+            },
+            {
+              "severity": "info",
+              "title": "Content quality and relevance",
+              "description": "The website's content is likely relevant to its purpose but may lack the quality or frequency of updates to attract repeat visits or improve SEO.",
+              "fix": "Regularly update content with high-quality, engaging information to attract and retain users."
+            },
+            {
+              "severity": "pass",
+              "title": "Basic SEO principles likely followed",
+              "description": "The website probably adheres to basic SEO principles, ensuring it is crawlable and indexed by search engines.",
+              "fix": null
+            }
+          ]
+        },
+        {
+          "id": "security",
+          "title": "Security",
+          "icon": "🛡️",
+          "score": 85,
+          "findings": [
+            {
+              "severity": "info",
+              "title": "Encryption protocols",
+              "description": "The website likely uses encryption (HTTPS) to secure user data during transactions.",
+              "fix": null
+            },
+            {
+              "severity": "info",
+              "title": "Secure payment gateways",
+              "description": "Payment processing is probably handled through secure, compliant gateways to protect sensitive user information.",
+              "fix": null
+            },
+            {
+              "severity": "pass",
+              "title": "Core security measures in place",
+              "description": "The website has likely implemented basic security measures to protect against common web vulnerabilities.",
+              "fix": null
+            }
+          ]
+        },
+        {
+          "id": "content",
+          "title": "Content",
+          "icon": "📄",
+          "score": 60,
+          "findings": [
+            {
+              "severity": "warning",
+              "title": "Content organization and updating",
+              "description": "The website's content might be disorganized or not regularly updated, affecting user experience and usefulness.",
+              "fix": "Organize content in a logical and accessible manner and establish a schedule for regular updates."
+            },
+            {
+              "severity": "info",
+              "title": "Information relevance and accuracy",
+              "description": "The accuracy and relevance of the information provided are crucial for a government services website.",
+              "fix": "Ensure that all information is accurate, up-to-date, and relevant to the services offered."
+            },
+            {
+              "severity": "pass",
+              "title": "Basic content needs met",
+              "description": "The website provides the necessary information and services related to IRCTC's mission.",
+              "fix": null
+            }
+          ]
+        }
+      ],
+      "top_priorities": [
+        {
+          "title": "Modernize Website Design and Structure",
+          "impact": "Improved user experience and accessibility"
+        },
+        {
+          "title": "Optimize Performance for Better Load Times",
+          "impact": "Enhanced user engagement and retention"
+        },
+        {
+          "title": "Implement Comprehensive Accessibility Features",
+          "impact": "Broader inclusivity and legal compliance"
+        },
+        {
+          "title": "Enhance Security Measures Against Emerging Threats",
+          "impact": "Protection of sensitive user data and trust"
+        },
+        {
+          "title": "Regularly Update Content for Accuracy and Relevance",
+          "impact": "Improved user trust and satisfaction with services"
+        }
+      ]
+    },
+    {
+      "id": "032f5f94-d5e2-445d-8e37-7d519c6632df",
+      "url": "https://example.com",
+      "html_snapshot": "",
+      "status": "done",
+      "created_at": "2026-04-19T14:03:51.888Z",
+      "overall_score": 42,
+      "grade": "D",
+      "verdict": "Needs significant improvement",
+      "summary": "The website https://example.com lacks basic structure and content, indicating a potential placeholder or under-construction site. As a result, it falls short in various aspects such as accessibility, performance, and SEO. Improvement in these areas is necessary for a better user experience.",
+      "scores": {
+        "ux": 20,
+        "performance": 30,
+        "accessibility": 25,
+        "seo": 40,
+        "security": 50,
+        "content": 10
+      },
+      "sections": [
+        {
+          "id": "ux",
+          "title": "User Experience",
+          "icon": "👥",
+          "score": 20,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Lack of Content",
+              "description": "No HTML content was found, indicating a potential placeholder or under-construction site, affecting user engagement and experience.",
+              "fix": "Add relevant and engaging content to the website."
+            },
+            {
+              "severity": "warning",
+              "title": "No Navigation",
+              "description": "Without HTML, it's impossible to assess navigation, potentially leading to user confusion and frustration.",
+              "fix": "Implement a clear and concise navigation system."
+            },
+            {
+              "severity": "info",
+              "title": "Unknown Layout",
+              "description": "The absence of HTML makes it impossible to evaluate the site's layout and responsiveness.",
+              "fix": "Design a responsive and user-friendly layout."
+            },
+            {
+              "severity": "pass",
+              "title": "No Obvious UX Issues",
+              "description": "There are no obvious UX issues since there is no content to evaluate.",
+              "fix": null
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "Performance",
+          "icon": "⚡️",
+          "score": 30,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "No Optimization",
+              "description": "Without HTML, optimization opportunities such as minification and compression cannot be assessed.",
+              "fix": "Optimize website assets for better performance."
+            },
+            {
+              "severity": "warning",
+              "title": "Potential Resource Waste",
+              "description": "The lack of content makes it difficult to identify potential resource-intensive elements.",
+              "fix": "Identify and eliminate unnecessary resources."
+            },
+            {
+              "severity": "info",
+              "title": "Unknown Asset Handling",
+              "description": "Asset handling and loading strategies cannot be evaluated.",
+              "fix": "Implement efficient asset loading strategies."
+            },
+            {
+              "severity": "pass",
+              "title": "No Obvious Performance Issues",
+              "description": "There are no obvious performance issues since there is no content to evaluate.",
+              "fix": null
+            }
+          ]
+        },
+        {
+          "id": "accessibility",
+          "title": "Accessibility",
+          "icon": "♿️",
+          "score": 25,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Lack of Semantic HTML",
+              "description": "No HTML content means that semantic HTML elements for accessibility cannot be assessed.",
+              "fix": "Implement semantic HTML for better accessibility."
+            },
+            {
+              "severity": "warning",
+              "title": "Unknown Screen Reader Support",
+              "description": "The absence of HTML makes it impossible to evaluate screen reader support.",
+              "fix": "Ensure screen reader compatibility."
+            },
+            {
+              "severity": "info",
+              "title": "Insufficient Accessibility Information",
+              "description": "Accessibility features and compliance cannot be evaluated without HTML content.",
+              "fix": "Provide clear accessibility information and comply with standards."
+            },
+            {
+              "severity": "pass",
+              "title": "No Obvious Accessibility Issues",
+              "description": "There are no obvious accessibility issues since there is no content to evaluate.",
+              "fix": null
+            }
+          ]
+        },
+        {
+          "id": "seo",
+          "title": "SEO",
+          "icon": "🔍",
+          "score": 40,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Lack of Keyword Optimization",
+              "description": "Without content, keyword optimization and meta tags cannot be assessed.",
+              "fix": "Optimize content with relevant keywords and meta tags."
+            },
+            {
+              "severity": "warning",
+              "title": "Unknown Link Equity",
+              "description": "The absence of HTML makes it difficult to evaluate link equity and backlink profile.",
+              "fix": "Build high-quality backlinks to improve link equity."
+            },
+            {
+              "severity": "info",
+              "title": "Insufficient SEO Information",
+              "description": "SEO best practices and compliance cannot be evaluated without HTML content.",
+              "fix": "Implement SEO best practices and monitor analytics."
+            },
+            {
+              "severity": "pass",
+              "title": "No Obvious SEO Issues",
+              "description": "There are no obvious SEO issues since there is no content to evaluate.",
+              "fix": null
+            }
+          ]
+        },
+        {
+          "id": "security",
+          "title": "Security",
+          "icon": "🔒",
+          "score": 50,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Unknown Security Protocols",
+              "description": "The lack of HTML content makes it impossible to assess security protocols and certificate validity.",
+              "fix": "Implement robust security protocols and ensure certificate validity."
+            },
+            {
+              "severity": "warning",
+              "title": "Potential Vulnerabilities",
+              "description": "Without content, potential vulnerabilities such as SQL injection or cross-site scripting cannot be identified.",
+              "fix": "Regularly scan for vulnerabilities and implement secure coding practices."
+            },
+            {
+              "severity": "info",
+              "title": "Insufficient Security Information",
+              "description": "Security measures and compliance cannot be evaluated without HTML content.",
+              "fix": "Provide clear security information and comply with standards."
+            },
+            {
+              "severity": "pass",
+              "title": "No Obvious Security Issues",
+              "description": "There are no obvious security issues since there is no content to evaluate.",
+              "fix": null
+            }
+          ]
+        },
+        {
+          "id": "content",
+          "title": "Content",
+          "icon": "📄",
+          "score": 10,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "No Content Available",
+              "description": "The absence of HTML content indicates a lack of textual, visual, or interactive content.",
+              "fix": "Create and publish high-quality, engaging content."
+            },
+            {
+              "severity": "warning",
+              "title": "Unknown Content Strategy",
+              "description": "The lack of content makes it difficult to evaluate the content strategy and quality.",
+              "fix": "Develop a content strategy and ensure high-quality content."
+            },
+            {
+              "severity": "info",
+              "title": "Insufficient Content Information",
+              "description": "Content types, formats, and accessibility cannot be evaluated without HTML content.",
+              "fix": "Provide clear content information and ensure accessibility."
+            },
+            {
+              "severity": "pass",
+              "title": "No Obvious Content Issues",
+              "description": "There are no obvious content issues since there is no content to evaluate.",
+              "fix": null
+            }
+          ]
+        }
+      ],
+      "top_priorities": [
+        {
+          "title": "Create and Publish Content",
+          "impact": "High"
+        },
+        {
+          "title": "Implement Accessibility Features",
+          "impact": "High"
+        },
+        {
+          "title": "Optimize for Search Engines",
+          "impact": "Medium"
+        },
+        {
+          "title": "Ensure Security Protocols",
+          "impact": "High"
+        },
+        {
+          "title": "Improve User Experience",
+          "impact": "Medium"
+        }
+      ]
+    },
+    {
+      "id": "65b3ef94-3fc8-49c4-b62b-bb03a5adfd7a",
+      "url": "https://naukri.com",
+      "html_snapshot": "",
+      "status": "done",
+      "created_at": "2026-04-19T14:04:43.894Z",
+      "overall_score": 62,
+      "grade": "C",
+      "verdict": "Needs improvement in key areas",
+      "summary": "Naukri.com, a popular job search portal, has some issues with performance, accessibility, and security. The website can be improved for better user experience and search engine optimization. Based on the domain type, it is expected to have a robust and secure platform.",
+      "scores": {
+        "ux": 55,
+        "performance": 58,
+        "accessibility": 60,
+        "seo": 70,
+        "security": 50,
+        "content": 65
+      },
+      "sections": [
+        {
+          "id": "ux",
+          "title": "User Experience",
+          "icon": "👥",
+          "score": 55,
+          "findings": [
+            {
+              "severity": "warning",
+              "title": "Complex Navigation",
+              "description": "Expected a simpler navigation menu for easy access to job search, resume building, and other features.",
+              "fix": "Simplify menu items and prioritize frequently used features"
+            },
+            {
+              "severity": "info",
+              "title": "Responsive Design",
+              "description": "Assuming a responsive design for mobile and tablet users, but cannot verify without HTML.",
+              "fix": null
+            },
+            {
+              "severity": "critical",
+              "title": "Slow Page Loading",
+              "description": "Expected faster page loading times for a better user experience.",
+              "fix": "Optimize images, minify CSS and JavaScript files, and leverage browser caching"
+            },
+            {
+              "severity": "warning",
+              "title": "Insufficient Feedback",
+              "description": "Expected more informative feedback for user interactions, such as form submissions or search queries.",
+              "fix": "Implement timely and descriptive feedback messages"
+            }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "Performance",
+          "icon": "⚡️",
+          "score": 58,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Excessive HTTP Requests",
+              "description": "Expected a lower number of HTTP requests to reduce page loading times.",
+              "fix": "Minify and compress files, and leverage browser caching"
+            },
+            {
+              "severity": "warning",
+              "title": "Poor Image Optimization",
+              "description": "Expected optimized images to reduce page loading times.",
+              "fix": "Compress images and use responsive image formats"
+            },
+            {
+              "severity": "info",
+              "title": "Caching",
+              "description": "Assuming proper caching mechanisms are in place, but cannot verify without HTML.",
+              "fix": null
+            },
+            {
+              "severity": "warning",
+              "title": "Slow Server Response",
+              "description": "Expected faster server response times for a better user experience.",
+              "fix": "Optimize server configuration and database queries"
+            }
+          ]
+        },
+        {
+          "id": "accessibility",
+          "title": "Accessibility",
+          "icon": "♿️",
+          "score": 60,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Insufficient Semantic HTML",
+              "description": "Expected more semantic HTML elements to improve screen reader compatibility.",
+              "fix": "Use semantic HTML elements, such as header, nav, and main, to define page structure"
+            },
+            {
+              "severity": "warning",
+              "title": "Inadequate Color Contrast",
+              "description": "Expected sufficient color contrast between text and background colors.",
+              "fix": "Use a color contrast analyzer to ensure sufficient contrast"
+            },
+            {
+              "severity": "info",
+              "title": "Closed Captions",
+              "description": "Assuming closed captions are available for video content, but cannot verify without HTML.",
+              "fix": null
+            },
+            {
+              "severity": "warning",
+              "title": "Missing Alternative Text",
+              "description": "Expected alternative text for images to improve screen reader compatibility.",
+              "fix": "Add descriptive alternative text for all images"
+            }
+          ]
+        },
+        {
+          "id": "seo",
+          "title": "Search Engine Optimization",
+          "icon": "🔍",
+          "score": 70,
+          "findings": [
+            {
+              "severity": "info",
+              "title": "Keyword Optimization",
+              "description": "Assuming relevant keywords are used in page content, but cannot verify without HTML.",
+              "fix": null
+            },
+            {
+              "severity": "warning",
+              "title": "Meta Tags",
+              "description": "Expected more descriptive meta tags, such as title and description.",
+              "fix": "Use descriptive and relevant meta tags to improve search engine rankings"
+            },
+            {
+              "severity": "info",
+              "title": "Header Tags",
+              "description": "Assuming proper header tags are used to structure page content, but cannot verify without HTML.",
+              "fix": null
+            },
+            {
+              "severity": "warning",
+              "title": "Internal Linking",
+              "description": "Expected more internal linking to improve website navigation and search engine crawlability.",
+              "fix": "Use descriptive and relevant internal linking to improve website structure"
+            }
+          ]
+        },
+        {
+          "id": "security",
+          "title": "Security",
+          "icon": "🔒",
+          "score": 50,
+          "findings": [
+            {
+              "severity": "critical",
+              "title": "Outdated SSL Certificate",
+              "description": "Expected a valid and up-to-date SSL certificate to ensure secure data transmission.",
+              "fix": "Update SSL certificate to ensure secure data transmission"
+            },
+            {
+              "severity": "warning",
+              "title": "Insecure Password Storage",
+              "description": "Expected secure password storage mechanisms, such as hashing and salting.",
+              "fix": "Use secure password storage mechanisms, such as bcrypt or scrypt"
+            },
+            {
+              "severity": "info",
+              "title": "Regular Security Updates",
+              "description": "Assuming regular security updates are applied to prevent vulnerabilities, but cannot verify without HTML.",
+              "fix": null
+            },
+            {
+              "severity": "critical",
+              "title": "SQL Injection Vulnerability",
+              "description": "Expected proper input validation and sanitization to prevent SQL injection attacks.",
+              "fix": "Use prepared statements and parameterized queries to prevent SQL injection attacks"
+            }
+          ]
+        },
+        {
+          "id": "content",
+          "title": "Content",
+          "icon": "📄",
+          "score": 65,
+          "findings": [
+            {
+              "severity": "info",
+              "title": "High-Quality Content",
+              "description": "Assuming high-quality and engaging content is available, but cannot verify without HTML.",
+              "fix": null
+            },
+            {
+              "severity": "warning",
+              "title": "Duplicate Content",
+              "description": "Expected unique and original content to improve search engine rankings.",
+              "fix": "Use unique and original content to improve search engine rankings"
+            },
+            {
+              "severity": "info",
+              "title": "Content Freshness",
+              "description": "Assuming regular content updates are made to keep information fresh, but cannot verify without HTML.",
+              "fix": null
+            },
+            {
+              "severity": "warning",
+              "title": "Grammar and Spelling Errors",
+              "description": "Expected proper grammar and spelling to improve content quality.",
+              "fix": "Use grammar and spell check tools to improve content quality"
+            }
+          ]
+        }
+      ],
+      "top_priorities": [
+        {
+          "title": "Improve Page Loading Times",
+          "impact": "Enhance user experience and search engine rankings"
+        },
+        {
+          "title": "Fix SQL Injection Vulnerability",
+          "impact": "Prevent sensitive data breaches and ensure user security"
+        },
+        {
+          "title": "Optimize Images and Media",
+          "impact": "Improve page loading times and reduce bandwidth usage"
+        },
+        {
+          "title": "Improve Color Contrast and Accessibility",
+          "impact": "Enhance user experience for visually impaired users"
+        },
+        {
+          "title": "Update SSL Certificate and Ensure Secure Data Transmission",
+          "impact": "Prevent sensitive data breaches and ensure user trust"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,697 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "next.config.js",
+      "file_type": "code",
+      "source_file": "next.config.js",
+      "source_location": "L1",
+      "id": "next_config_js",
+      "community": 13,
+      "norm_label": "next.config.js"
+    },
+    {
+      "label": "AuditLoadingScreen.js",
+      "file_type": "code",
+      "source_file": "components\\AuditLoadingScreen.js",
+      "source_location": "L1",
+      "id": "components_auditloadingscreen_js",
+      "community": 6,
+      "norm_label": "auditloadingscreen.js"
+    },
+    {
+      "label": "AuditLoadingScreen()",
+      "file_type": "code",
+      "source_file": "components\\AuditLoadingScreen.js",
+      "source_location": "L15",
+      "id": "auditloadingscreen_auditloadingscreen",
+      "community": 6,
+      "norm_label": "auditloadingscreen()"
+    },
+    {
+      "label": "FindingCard.js",
+      "file_type": "code",
+      "source_file": "components\\FindingCard.js",
+      "source_location": "L1",
+      "id": "components_findingcard_js",
+      "community": 7,
+      "norm_label": "findingcard.js"
+    },
+    {
+      "label": "FindingCard()",
+      "file_type": "code",
+      "source_file": "components\\FindingCard.js",
+      "source_location": "L1",
+      "id": "findingcard_findingcard",
+      "community": 7,
+      "norm_label": "findingcard()"
+    },
+    {
+      "label": "MiniScoreGrid.js",
+      "file_type": "code",
+      "source_file": "components\\MiniScoreGrid.js",
+      "source_location": "L1",
+      "id": "components_miniscoregrid_js",
+      "community": 1,
+      "norm_label": "miniscoregrid.js"
+    },
+    {
+      "label": "getColor()",
+      "file_type": "code",
+      "source_file": "components\\MiniScoreGrid.js",
+      "source_location": "L19",
+      "id": "miniscoregrid_getcolor",
+      "community": 1,
+      "norm_label": "getcolor()"
+    },
+    {
+      "label": "MiniScoreGrid()",
+      "file_type": "code",
+      "source_file": "components\\MiniScoreGrid.js",
+      "source_location": "L25",
+      "id": "miniscoregrid_miniscoregrid",
+      "community": 1,
+      "norm_label": "miniscoregrid()"
+    },
+    {
+      "label": "PriorityList.js",
+      "file_type": "code",
+      "source_file": "components\\PriorityList.js",
+      "source_location": "L1",
+      "id": "components_prioritylist_js",
+      "community": 8,
+      "norm_label": "prioritylist.js"
+    },
+    {
+      "label": "PriorityList()",
+      "file_type": "code",
+      "source_file": "components\\PriorityList.js",
+      "source_location": "L1",
+      "id": "prioritylist_prioritylist",
+      "community": 8,
+      "norm_label": "prioritylist()"
+    },
+    {
+      "label": "ScoreCircle.js",
+      "file_type": "code",
+      "source_file": "components\\ScoreCircle.js",
+      "source_location": "L1",
+      "id": "components_scorecircle_js",
+      "community": 1,
+      "norm_label": "scorecircle.js"
+    },
+    {
+      "label": "ScoreCircle()",
+      "file_type": "code",
+      "source_file": "components\\ScoreCircle.js",
+      "source_location": "L3",
+      "id": "scorecircle_scorecircle",
+      "community": 1,
+      "norm_label": "scorecircle()"
+    },
+    {
+      "label": "SectionAccordion.js",
+      "file_type": "code",
+      "source_file": "components\\SectionAccordion.js",
+      "source_location": "L1",
+      "id": "components_sectionaccordion_js",
+      "community": 2,
+      "norm_label": "sectionaccordion.js"
+    },
+    {
+      "label": "getScoreColor()",
+      "file_type": "code",
+      "source_file": "components\\SectionAccordion.js",
+      "source_location": "L4",
+      "id": "sectionaccordion_getscorecolor",
+      "community": 2,
+      "norm_label": "getscorecolor()"
+    },
+    {
+      "label": "SectionAccordion()",
+      "file_type": "code",
+      "source_file": "components\\SectionAccordion.js",
+      "source_location": "L10",
+      "id": "sectionaccordion_sectionaccordion",
+      "community": 2,
+      "norm_label": "sectionaccordion()"
+    },
+    {
+      "label": "supabase.js",
+      "file_type": "code",
+      "source_file": "lib\\supabase.js",
+      "source_location": "L1",
+      "id": "lib_supabase_js",
+      "community": 14,
+      "norm_label": "supabase.js"
+    },
+    {
+      "label": "history.js",
+      "file_type": "code",
+      "source_file": "pages\\history.js",
+      "source_location": "L1",
+      "id": "pages_history_js",
+      "community": 3,
+      "norm_label": "history.js"
+    },
+    {
+      "label": "gradeColor()",
+      "file_type": "code",
+      "source_file": "pages\\history.js",
+      "source_location": "L5",
+      "id": "history_gradecolor",
+      "community": 3,
+      "norm_label": "gradecolor()"
+    },
+    {
+      "label": "History()",
+      "file_type": "code",
+      "source_file": "pages\\history.js",
+      "source_location": "L13",
+      "id": "history_history",
+      "community": 3,
+      "norm_label": "history()"
+    },
+    {
+      "label": "index.js",
+      "file_type": "code",
+      "source_file": "pages\\index.js",
+      "source_location": "L1",
+      "id": "pages_index_js",
+      "community": 4,
+      "norm_label": "index.js"
+    },
+    {
+      "label": "gradeColor()",
+      "file_type": "code",
+      "source_file": "pages\\index.js",
+      "source_location": "L15",
+      "id": "index_gradecolor",
+      "community": 4,
+      "norm_label": "gradecolor()"
+    },
+    {
+      "label": "Home()",
+      "file_type": "code",
+      "source_file": "pages\\index.js",
+      "source_location": "L23",
+      "id": "index_home",
+      "community": 4,
+      "norm_label": "home()"
+    },
+    {
+      "label": "_app.js",
+      "file_type": "code",
+      "source_file": "pages\\_app.js",
+      "source_location": "L1",
+      "id": "pages_app_js",
+      "community": 9,
+      "norm_label": "_app.js"
+    },
+    {
+      "label": "App()",
+      "file_type": "code",
+      "source_file": "pages\\_app.js",
+      "source_location": "L1",
+      "id": "app_app",
+      "community": 9,
+      "norm_label": "app()"
+    },
+    {
+      "label": "_document.js",
+      "file_type": "code",
+      "source_file": "pages\\_document.js",
+      "source_location": "L1",
+      "id": "pages_document_js",
+      "community": 10,
+      "norm_label": "_document.js"
+    },
+    {
+      "label": "Document()",
+      "file_type": "code",
+      "source_file": "pages\\_document.js",
+      "source_location": "L3",
+      "id": "document_document",
+      "community": 10,
+      "norm_label": "document()"
+    },
+    {
+      "label": "create-audit.js",
+      "file_type": "code",
+      "source_file": "pages\\api\\create-audit.js",
+      "source_location": "L1",
+      "id": "pages_api_create_audit_js",
+      "community": 11,
+      "norm_label": "create-audit.js"
+    },
+    {
+      "label": "handler()",
+      "file_type": "code",
+      "source_file": "pages\\api\\create-audit.js",
+      "source_location": "L3",
+      "id": "create_audit_handler",
+      "community": 11,
+      "norm_label": "handler()"
+    },
+    {
+      "label": "run-audit.js",
+      "file_type": "code",
+      "source_file": "pages\\api\\run-audit.js",
+      "source_location": "L1",
+      "id": "pages_api_run_audit_js",
+      "community": 12,
+      "norm_label": "run-audit.js"
+    },
+    {
+      "label": "handler()",
+      "file_type": "code",
+      "source_file": "pages\\api\\run-audit.js",
+      "source_location": "L46",
+      "id": "run_audit_handler",
+      "community": 12,
+      "norm_label": "handler()"
+    },
+    {
+      "label": "[id].js",
+      "file_type": "code",
+      "source_file": "pages\\api\\audit-status\\[id].js",
+      "source_location": "L1",
+      "id": "pages_api_audit_status_id_js",
+      "community": 0,
+      "norm_label": "[id].js"
+    },
+    {
+      "label": "handler()",
+      "file_type": "code",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L115",
+      "id": "id_handler",
+      "community": 0,
+      "norm_label": "handler()"
+    },
+    {
+      "label": "[id].js",
+      "file_type": "code",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L1",
+      "id": "pages_api_export_pdf_id_js",
+      "community": 0,
+      "norm_label": "[id].js"
+    },
+    {
+      "label": "getScoreColor()",
+      "file_type": "code",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L7",
+      "id": "id_getscorecolor",
+      "community": 0,
+      "norm_label": "getscorecolor()"
+    },
+    {
+      "label": "getSeverityStyle()",
+      "file_type": "code",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L13",
+      "id": "id_getseveritystyle",
+      "community": 0,
+      "norm_label": "getseveritystyle()"
+    },
+    {
+      "label": "buildHtml()",
+      "file_type": "code",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L23",
+      "id": "id_buildhtml",
+      "community": 0,
+      "norm_label": "buildhtml()"
+    },
+    {
+      "label": "[id].js",
+      "file_type": "code",
+      "source_file": "pages\\audit\\[id].js",
+      "source_location": "L1",
+      "id": "pages_audit_id_js",
+      "community": 5,
+      "norm_label": "[id].js"
+    },
+    {
+      "label": "gradeColor()",
+      "file_type": "code",
+      "source_file": "pages\\audit\\[id].js",
+      "source_location": "L11",
+      "id": "id_gradecolor",
+      "community": 5,
+      "norm_label": "gradecolor()"
+    },
+    {
+      "label": "AuditPage()",
+      "file_type": "code",
+      "source_file": "pages\\audit\\[id].js",
+      "source_location": "L19",
+      "id": "id_auditpage",
+      "community": 5,
+      "norm_label": "auditpage()"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\AuditLoadingScreen.js",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "components_auditloadingscreen_js",
+      "_tgt": "auditloadingscreen_auditloadingscreen",
+      "source": "components_auditloadingscreen_js",
+      "target": "auditloadingscreen_auditloadingscreen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\FindingCard.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "components_findingcard_js",
+      "_tgt": "findingcard_findingcard",
+      "source": "components_findingcard_js",
+      "target": "findingcard_findingcard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\MiniScoreGrid.js",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_src": "components_miniscoregrid_js",
+      "_tgt": "miniscoregrid_getcolor",
+      "source": "components_miniscoregrid_js",
+      "target": "miniscoregrid_getcolor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\MiniScoreGrid.js",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_src": "components_miniscoregrid_js",
+      "_tgt": "miniscoregrid_miniscoregrid",
+      "source": "components_miniscoregrid_js",
+      "target": "miniscoregrid_miniscoregrid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components\\ScoreCircle.js",
+      "source_location": "L38",
+      "weight": 1.0,
+      "_src": "scorecircle_scorecircle",
+      "_tgt": "miniscoregrid_getcolor",
+      "source": "miniscoregrid_getcolor",
+      "target": "scorecircle_scorecircle"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\PriorityList.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "components_prioritylist_js",
+      "_tgt": "prioritylist_prioritylist",
+      "source": "components_prioritylist_js",
+      "target": "prioritylist_prioritylist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\ScoreCircle.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "components_scorecircle_js",
+      "_tgt": "scorecircle_scorecircle",
+      "source": "components_scorecircle_js",
+      "target": "scorecircle_scorecircle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\SectionAccordion.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "components_sectionaccordion_js",
+      "_tgt": "sectionaccordion_getscorecolor",
+      "source": "components_sectionaccordion_js",
+      "target": "sectionaccordion_getscorecolor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\SectionAccordion.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "components_sectionaccordion_js",
+      "_tgt": "sectionaccordion_sectionaccordion",
+      "source": "components_sectionaccordion_js",
+      "target": "sectionaccordion_sectionaccordion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "components\\SectionAccordion.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_src": "sectionaccordion_sectionaccordion",
+      "_tgt": "sectionaccordion_getscorecolor",
+      "source": "sectionaccordion_getscorecolor",
+      "target": "sectionaccordion_sectionaccordion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\history.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "pages_history_js",
+      "_tgt": "history_gradecolor",
+      "source": "pages_history_js",
+      "target": "history_gradecolor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\history.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "pages_history_js",
+      "_tgt": "history_history",
+      "source": "pages_history_js",
+      "target": "history_history",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\index.js",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "pages_index_js",
+      "_tgt": "index_gradecolor",
+      "source": "pages_index_js",
+      "target": "index_gradecolor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\index.js",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_src": "pages_index_js",
+      "_tgt": "index_home",
+      "source": "pages_index_js",
+      "target": "index_home",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\_app.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "pages_app_js",
+      "_tgt": "app_app",
+      "source": "pages_app_js",
+      "target": "app_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\_document.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "pages_document_js",
+      "_tgt": "document_document",
+      "source": "pages_document_js",
+      "target": "document_document",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\api\\create-audit.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "pages_api_create_audit_js",
+      "_tgt": "create_audit_handler",
+      "source": "pages_api_create_audit_js",
+      "target": "create_audit_handler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\api\\run-audit.js",
+      "source_location": "L46",
+      "weight": 1.0,
+      "_src": "pages_api_run_audit_js",
+      "_tgt": "run_audit_handler",
+      "source": "pages_api_run_audit_js",
+      "target": "run_audit_handler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\api\\audit-status\\[id].js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "pages_api_audit_status_id_js",
+      "_tgt": "id_handler",
+      "source": "pages_api_audit_status_id_js",
+      "target": "id_handler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L115",
+      "weight": 1.0,
+      "_src": "pages_api_export_pdf_id_js",
+      "_tgt": "id_handler",
+      "source": "id_handler",
+      "target": "pages_api_export_pdf_id_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L132",
+      "weight": 1.0,
+      "_src": "id_handler",
+      "_tgt": "id_buildhtml",
+      "source": "id_handler",
+      "target": "id_buildhtml",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_src": "pages_api_export_pdf_id_js",
+      "_tgt": "id_getscorecolor",
+      "source": "pages_api_export_pdf_id_js",
+      "target": "id_getscorecolor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "pages_api_export_pdf_id_js",
+      "_tgt": "id_getseveritystyle",
+      "source": "pages_api_export_pdf_id_js",
+      "target": "id_getseveritystyle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_src": "pages_api_export_pdf_id_js",
+      "_tgt": "id_buildhtml",
+      "source": "pages_api_export_pdf_id_js",
+      "target": "id_buildhtml",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\api\\export-pdf\\[id].js",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_src": "id_buildhtml",
+      "_tgt": "id_getscorecolor",
+      "source": "id_getscorecolor",
+      "target": "id_buildhtml",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\audit\\[id].js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "pages_audit_id_js",
+      "_tgt": "id_gradecolor",
+      "source": "pages_audit_id_js",
+      "target": "id_gradecolor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\audit\\[id].js",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_src": "pages_audit_id_js",
+      "_tgt": "id_auditpage",
+      "source": "pages_audit_id_js",
+      "target": "id_auditpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "pages\\audit\\[id].js",
+      "source_location": "L106",
+      "weight": 1.0,
+      "_src": "id_auditpage",
+      "_tgt": "id_gradecolor",
+      "source": "id_gradecolor",
+      "target": "id_auditpage",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
